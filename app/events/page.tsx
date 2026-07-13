@@ -40,11 +40,11 @@ export default function EventsPage() {
                     {/* Map event ID to an appropriate Unsplash image for the demo */}
                     <img 
                       src={
-                        ev.id === 'wedding' ? 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80' :
-                        ev.id === 'corporate' ? 'https://images.unsplash.com/photo-1556761175-5973dc0f32b7?w=800&q=80' :
-                        ev.id === 'airport' ? 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80' :
-                        ev.id === 'party' ? 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80' :
-                        'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80' // roadtrip
+                        ev.id === 'wedding' ? '/cars/event-wedding.png' :
+                        ev.id === 'corporate' ? '/cars/event-corporate.png' :
+                        ev.id === 'airport' ? '/cars/event-airport.png' :
+                        ev.id === 'party' ? '/cars/event-party.png' :
+                        '/cars/event-roadtrip.png' // roadtrip
                       }
                       alt={ev.label}
                       className="w-full h-full object-cover"

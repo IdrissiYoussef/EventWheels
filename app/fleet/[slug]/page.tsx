@@ -113,10 +113,11 @@ export default async function CarDetailPage({ params }: { params: Promise<{ slug
           </div>
 
           {/* Sidebar (Booking & Specs) */}
-          <div className="lg:col-span-1 space-y-6">
-            
+          <div className="lg:col-span-1">
+            <div className="sticky top-24 space-y-6">
+
             {/* Booking Card */}
-            <div className="bg-white p-6 rounded-2xl shadow-elevated sticky top-24 border-t-4 border-terracotta-500">
+            <div className="bg-white p-6 rounded-2xl shadow-elevated border-t-4 border-terracotta-500">
               <div className="flex items-end gap-1 mb-6">
                 <span className="text-4xl font-heading font-bold text-navy-800">{car.pricePerDay}</span>
                 <span className="text-navy-800/50 font-medium mb-1">MAD / day</span>
@@ -185,7 +186,9 @@ export default async function CarDetailPage({ params }: { params: Promise<{ slug
               </div>
             </div>
 
+            </div>
           </div>
+
         </div>
 
         {/* Related Cars */}
